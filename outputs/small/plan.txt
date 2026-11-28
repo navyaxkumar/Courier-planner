@@ -1,0 +1,99 @@
+[1] PARCEL PRIORITY ORDER (merge sort: priority, deadline, value)
+#   ID   Class     Deadline  Destination  kg  Value  Score
+--  ---  --------  --------  -----------  --  -----  -----
+1   P01  URGENT    09:45     Hospital     3   2500   168
+2   P07  URGENT    10:15     College      2   1500   155
+3   P10  URGENT    10:30     Hospital     1   700    146
+4   P12  EXPRESS   10:00     Market       2   400    106
+5   P04  EXPRESS   10:45     Stadium      4   3000   127
+6   P02  EXPRESS   11:00     Park         2   900    105
+7   P08  EXPRESS   12:00     Tech Hub     3   2000   110
+8   P11  EXPRESS   13:30     Park         7   1800   99
+9   P05  STANDARD  13:00     Market       1   300    57
+10  P09  STANDARD  14:00     Library      4   600    54
+11  P03  STANDARD  15:00     Mall         5   1200   54
+12  P06  STANDARD  17:00     Station      6   800    38
+
+[2] PARCEL SELECTION (0/1 knapsack)
+Capacity 15 kg | selected 7 parcels | load 15 kg | total score 864
+ID   Node  kg  Score
+---  ----  --  -----
+P01  C     3   168
+P07  E     2   155
+P10  C     1   146
+P12  A     2   106
+P04  J     4   127
+P02  H     2   105
+P05  A     1   57
+Greedy approximation: score 847, load 14 kg (98.0% of the DP optimum)
+Deferred to a later trip (5): P08, P11, P09, P03, P06
+
+DP table:
+i   item (weight,score)  0  1    2    3    4    5    6    7    8    9    10   11   12   13   14   15
+--  -------------------  -  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---  ---
+0   none                 0  0    0    0    0    0    0    0    0    0    0    0    0    0    0    0
+1   P01 (3kg,168)        0  0    0    168  168  168  168  168  168  168  168  168  168  168  168  168
+2   P07 (2kg,155)        0  0    155  168  168  323  323  323  323  323  323  323  323  323  323  323
+3   P10 (1kg,146)        0  146  155  301  314  323  469  469  469  469  469  469  469  469  469  469
+4   P12 (2kg,106)        0  146  155  301  314  407  469  469  575  575  575  575  575  575  575  575
+5   P04 (4kg,127)        0  146  155  301  314  407  469  469  575  575  596  596  702  702  702  702
+6   P02 (2kg,105)        0  146  155  301  314  407  469  512  575  575  680  680  702  702  807  807
+7   P08 (3kg,110)        0  146  155  301  314  407  469  512  575  579  680  685  702  790  807  812
+8   P11 (7kg,99)         0  146  155  301  314  407  469  512  575  579  680  685  702  790  807  812
+9   P05 (1kg,57)         0  146  203  301  358  407  469  526  575  632  680  737  742  790  847  864
+10  P09 (4kg,54)         0  146  203  301  358  407  469  526  575  632  680  737  742  790  847  864
+11  P03 (5kg,54)         0  146  203  301  358  407  469  526  575  632  680  737  742  790  847  864
+12  P06 (6kg,38)         0  146  203  301  358  407  469  526  575  632  680  737  742  790  847  864
+Full table: 13 rows x 16 columns, 1 column = 1000 g.
+
+[3] SHORTEST PATHS FROM DEPOT D (Dijkstra) | graph: 10 nodes, 19 edges
+Stop  Name      km    Path
+----  --------  ----  -----------------
+A     Market    2.40  D > A
+C     Hospital  6.40  D > B > C
+E     College   3.60  D > E
+H     Park      6.00  D > E > H
+J     Stadium   8.90  D > A > F > G > J
+
+[4] DELIVERY ROUTE
+  Method             km     Late  Weighted late min
+-------------------  -----  ----  -----------------
+  nearest_neighbour  22.70  1     31
+  two_opt            22.20  0     0
+  exact_shortest     22.20  1     2
+* deadline_aware     22.20  0     0
+
+Final route (deadline_aware): D -> A -> C -> J -> H -> E -> D
+Route length: 22.20 km | MST lower bound 16.20 km (route is at most 1.37x the optimum)
+Leg  Road path  km    Total  Arrive  Deliver
+---  ---------  ----  -----  ------  ---------------
+1    D > A      2.40  2.40   09:06   P12, P05
+2    A > B > C  4.60  7.00   09:20   P01, P10
+3    C > G > J  4.50  11.50  09:34   P04
+4    J > I > H  4.70  16.20  09:48   P02
+5    H > E      2.40  18.60  09:57   P07
+6    E > D      3.60  22.20  10:09   return to depot
+
+[5] PACKING PLAN (load in this order; last delivery goes in first)
+Load #  ID   Node  kg  Position
+------  ---  ----  --  -----------------
+1       P07  E     2   bottom / deepest
+2       P02  H     2
+3       P04  J     4
+4       P01  C     3
+5       P10  C     1
+6       P12  A     2
+7       P05  A     1   top / by the door
+
+[6] STAGE RUNTIMES (single run)
+Stage                     ms
+------------------------  -----
+1. sorting                0.080
+2. feasibility check      0.052
+3. knapsack DP            0.089
+3b. knapsack greedy       0.080
+4. Dijkstra (all stops)   0.169
+5. nearest neighbour      0.027
+6. 2-opt                  0.031
+7. Held-Karp (exact)      0.277
+8. deadline-aware search  0.651

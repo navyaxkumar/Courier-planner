@@ -1,0 +1,10 @@
+stage,small_ms,medium_ms,large_ms
+1. sorting,0.013,0.0575,0.3346
+2. feasibility check,0.0115,0.0548,0.2622
+3. knapsack DP,0.0243,0.2793,2.8312
+3b. knapsack greedy,0.0145,0.0596,0.2247
+4. Dijkstra (all stops),0.0461,0.5446,12.1252
+5. nearest neighbour,0.0059,0.022,0.3024
+6. 2-opt,0.0091,0.0793,1.7267
+7. Held-Karp (exact),0.0717,,
+8. deadline-aware search,0.1571,2.1909,675.4071

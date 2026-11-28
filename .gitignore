@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+outputs/run/
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Test and tool caches
+.pytest_cache/
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

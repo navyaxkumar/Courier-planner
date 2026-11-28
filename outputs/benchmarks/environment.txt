@@ -1,0 +1,4 @@
+Python 3.13.14
+Windows-11-10.0.26300-SP0
+repeats per measurement: 7
+quick mode: False

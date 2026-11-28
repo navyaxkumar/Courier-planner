@@ -1,0 +1,545 @@
+[1] PARCEL PRIORITY ORDER (merge sort: priority, deadline, value)
+#    ID    Class     Deadline  Destination  kg   Value  Score
+---  ----  --------  --------  -----------  ---  -----  -----
+1    P220  URGENT    10:00     Point 44     6.5  4200   184
+2    P018  URGENT    10:15     Point 60     4    4400   184
+3    P012  URGENT    10:15     Point 138    7.5  2100   161
+4    P208  URGENT    10:15     Point 55     5    1450   154
+5    P152  URGENT    10:15     Point 15     4.5  950    149
+6    P164  URGENT    10:15     Point 76     1.5  450    144
+7    P032  URGENT    10:30     Point 5      3.5  1900   158
+8    P107  URGENT    10:45     Point 175    2.5  2650   163
+9    P248  URGENT    10:45     Point 74     5.5  500    142
+10   P111  URGENT    11:00     Point 99     3.5  4750   183
+11   P147  URGENT    11:00     Point 117    5    800    144
+12   P066  URGENT    11:15     Point 99     0.5  4550   179
+13   P198  URGENT    11:15     Point 15     1.5  2950   163
+14   P237  URGENT    11:15     Point 44     5.5  2600   160
+15   P067  URGENT    11:30     Point 3      3    4300   176
+16   P125  URGENT    11:30     Point 57     5    3500   168
+17   P195  URGENT    11:30     Point 156    3.5  2800   161
+18   P154  URGENT    11:30     Point 33     1    2750   160
+19   P201  URGENT    11:30     Point 175    7.5  750    140
+20   P243  URGENT    11:45     Point 182    0.5  2300   154
+21   P108  URGENT    12:00     Point 126    5    3050   160
+22   P176  URGENT    12:00     Point 89     2.5  2950   159
+23   P183  URGENT    12:00     Point 157    0.5  1750   147
+24   P047  URGENT    12:00     Point 13     3    1600   146
+25   P096  URGENT    12:00     Point 140    3.5  550    135
+26   P089  URGENT    12:00     Point 150    5    100    131
+27   P193  URGENT    12:15     Point 176    2.5  2750   155
+28   P042  URGENT    12:15     Point 90     7    2600   154
+29   P159  URGENT    12:15     Point 65     3.5  1200   140
+30   P217  URGENT    12:15     Point 110    3    450    132
+31   P056  URGENT    12:30     Point 122    0.5  3150   158
+32   P171  URGENT    12:30     Point 3      7.5  2400   151
+33   P187  URGENT    12:30     Point 180    7.5  1750   144
+34   P081  URGENT    12:30     Point 148    1    350    130
+35   P064  URGENT    12:45     Point 188    2.5  2100   146
+36   P242  URGENT    12:45     Point 151    7.5  2100   146
+37   P070  URGENT    12:45     Point 112    8    1650   141
+38   P076  URGENT    12:45     Point 183    1.5  550    130
+39   P013  URGENT    13:00     Point 163    2.5  4650   170
+40   P169  URGENT    13:00     Point 4      4.5  3850   162
+41   P068  URGENT    13:00     Point 175    3    3100   155
+42   P244  URGENT    13:00     Point 67     0.5  1000   134
+43   P046  EXPRESS   11:00     Point 136    6.5  4250   138
+44   P232  EXPRESS   11:00     Point 149    1    1100   107
+45   P037  EXPRESS   11:00     Point 185    5.5  1050   106
+46   P174  EXPRESS   11:00     Point 46     3.5  1050   106
+47   P097  EXPRESS   11:00     Point 61     1.5  250    98
+48   P016  EXPRESS   11:00     Point 189    7.5  100    97
+49   P157  EXPRESS   11:15     Point 54     3    3800   132
+50   P015  EXPRESS   11:15     Point 127    8    2350   117
+51   P069  EXPRESS   11:15     Point 20     7    1750   111
+52   P215  EXPRESS   11:30     Point 73     4.5  3750   130
+53   P014  EXPRESS   11:30     Point 2      0.5  2100   114
+54   P065  EXPRESS   11:30     Point 181    5.5  1100   104
+55   P062  EXPRESS   11:45     Point 40     7.5  4050   131
+56   P239  EXPRESS   11:45     Point 187    4.5  2250   113
+57   P021  EXPRESS   11:45     Point 198    2.5  2200   113
+58   P149  EXPRESS   11:45     Point 170    4    1250   103
+59   P120  EXPRESS   12:00     Point 103    1.5  4500   135
+60   P084  EXPRESS   12:00     Point 44     5.5  3400   124
+61   P250  EXPRESS   12:00     Point 168    7.5  3400   124
+62   P055  EXPRESS   12:15     Point 190    5    4000   128
+63   P083  EXPRESS   12:15     Point 199    5    1700   105
+64   P190  EXPRESS   12:15     Point 155    1    1150   99
+65   P041  EXPRESS   12:15     Point 73     8    1050   98
+66   P177  EXPRESS   12:15     Point 156    2.5  1050   98
+67   P214  EXPRESS   12:15     Point 175    4    800    96
+68   P029  EXPRESS   12:30     Point 71     1    3300   120
+69   P086  EXPRESS   12:30     Point 146    8    3100   118
+70   P163  EXPRESS   12:30     Point 147    4.5  2750   114
+71   P231  EXPRESS   12:30     Point 182    2.5  800    95
+72   P160  EXPRESS   12:45     Point 100    6.5  4950   134
+73   P060  EXPRESS   12:45     Point 35     3.5  3550   120
+74   P005  EXPRESS   12:45     Point 47     7.5  750    92
+75   P017  EXPRESS   12:45     Point 139    5.5  550    90
+76   P006  EXPRESS   13:00     Point 68     8    4950   133
+77   P130  EXPRESS   13:00     Point 118    4.5  4950   133
+78   P135  EXPRESS   13:00     Point 5      7    3250   116
+79   P219  EXPRESS   13:00     Point 70     1.5  2200   106
+80   P170  EXPRESS   13:00     Point 88     1    950    93
+81   P100  EXPRESS   13:00     Point 19     1.5  800    92
+82   P026  EXPRESS   13:15     Point 62     7    3300   115
+83   P141  EXPRESS   13:15     Point 2      2.5  2250   104
+84   P145  EXPRESS   13:15     Point 120    4    1150   93
+85   P245  EXPRESS   13:15     Point 96     2.5  200    84
+86   P229  EXPRESS   13:30     Point 150    5    4900   130
+87   P143  EXPRESS   13:30     Point 83     6.5  3350   114
+88   P057  EXPRESS   13:30     Point 30     5.5  3100   112
+89   P179  EXPRESS   13:30     Point 79     7    2950   110
+90   P223  EXPRESS   13:30     Point 83     3    2800   109
+91   P206  EXPRESS   13:30     Point 48     7.5  1200   93
+92   P112  EXPRESS   13:30     Point 87     7    200    83
+93   P115  EXPRESS   13:45     Point 194    6.5  2800   107
+94   P166  EXPRESS   13:45     Point 172    6.5  850    87
+95   P071  EXPRESS   13:45     Point 78     5    650    85
+96   P191  EXPRESS   14:00     Point 72     4    3900   117
+97   P004  EXPRESS   14:00     Point 131    7.5  1400   92
+98   P204  EXPRESS   14:15     Point 7      0.5  4250   118
+99   P182  EXPRESS   14:15     Point 170    6    3450   110
+100  P045  EXPRESS   14:30     Point 55     3    2950   104
+101  P023  EXPRESS   14:30     Point 8      2.5  2600   101
+102  P119  EXPRESS   14:30     Point 40     1.5  1000   85
+103  P118  EXPRESS   14:30     Point 83     5    500    80
+104  P020  EXPRESS   14:30     Point 118    1    450    79
+105  P221  EXPRESS   14:30     Point 1      8    450    79
+106  P105  EXPRESS   14:45     Point 186    8    5000   123
+107  P185  EXPRESS   14:45     Point 34     7    3350   106
+108  P200  EXPRESS   14:45     Point 62     5    1600   89
+109  P128  EXPRESS   14:45     Point 142    0.5  1050   83
+110  P184  EXPRESS   15:15     Point 161    0.5  4150   111
+111  P095  EXPRESS   15:15     Point 31     4.5  3250   102
+112  P228  EXPRESS   15:15     Point 52     5.5  2850   98
+113  P138  EXPRESS   15:15     Point 25     4.5  2050   90
+114  P085  EXPRESS   15:15     Point 122    7    250    72
+115  P132  EXPRESS   15:15     Point 190    5    150    71
+116  P053  EXPRESS   15:30     Point 42     5.5  3550   104
+117  P003  EXPRESS   15:30     Point 14     1    3500   104
+118  P194  EXPRESS   15:30     Point 38     3    2900   98
+119  P116  EXPRESS   15:45     Point 183    7    3850   105
+120  P117  EXPRESS   15:45     Point 126    7.5  3350   100
+121  P161  EXPRESS   15:45     Point 88     5.5  3250   99
+122  P196  EXPRESS   15:45     Point 48     6    1250   79
+123  P212  EXPRESS   16:00     Point 138    7    500    71
+124  P106  STANDARD  13:00     Point 45     2.5  4700   101
+125  P082  STANDARD  13:00     Point 85     2.5  4650   100
+126  P209  STANDARD  13:00     Point 8      4    4550   99
+127  P077  STANDARD  13:00     Point 33     5    4450   98
+128  P092  STANDARD  13:00     Point 120    0.5  4400   98
+129  P049  STANDARD  13:00     Point 151    2.5  3900   93
+130  P140  STANDARD  13:00     Point 145    5    1550   69
+131  P134  STANDARD  13:15     Point 50     5.5  4900   101
+132  P188  STANDARD  13:15     Point 53     7    3800   90
+133  P044  STANDARD  13:15     Point 34     2    350    55
+134  P093  STANDARD  13:15     Point 179    0.5  150    53
+135  P210  STANDARD  13:30     Point 150    7.5  4550   96
+136  P052  STANDARD  13:30     Point 33     2    4250   93
+137  P011  STANDARD  13:30     Point 3      7    2700   78
+138  P094  STANDARD  13:30     Point 121    6    1150   62
+139  P129  STANDARD  13:30     Point 15     4.5  450    55
+140  P155  STANDARD  13:45     Point 128    6    4400   93
+141  P153  STANDARD  13:45     Point 104    1.5  4000   89
+142  P101  STANDARD  13:45     Point 194    3    2650   75
+143  P007  STANDARD  13:45     Point 4      7.5  1750   66
+144  P123  STANDARD  14:00     Point 40     5.5  3250   80
+145  P181  STANDARD  14:00     Point 78     6.5  1900   67
+146  P216  STANDARD  14:15     Point 158    6    4950   95
+147  P040  STANDARD  14:15     Point 178    1.5  4900   95
+148  P139  STANDARD  14:15     Point 144    1    4850   94
+149  P249  STANDARD  14:15     Point 39     4.5  3300   79
+150  P142  STANDARD  14:15     Point 96     4    3250   78
+151  P079  STANDARD  14:15     Point 57     2    3050   76
+152  P238  STANDARD  14:15     Point 163    1.5  400    50
+153  P043  STANDARD  14:30     Point 138    6    3600   81
+154  P241  STANDARD  14:30     Point 37     4.5  2750   72
+155  P146  STANDARD  14:30     Point 132    5.5  700    52
+156  P168  STANDARD  14:30     Point 192    4.5  650    51
+157  P211  STANDARD  14:45     Point 45     6    3850   81
+158  P131  STANDARD  14:45     Point 197    2    2850   71
+159  P063  STANDARD  14:45     Point 137    7    2350   66
+160  P224  STANDARD  14:45     Point 86     2.5  1650   59
+161  P136  STANDARD  14:45     Point 77     0.5  100    44
+162  P230  STANDARD  15:00     Point 102    7.5  4800   90
+163  P126  STANDARD  15:00     Point 117    1.5  2800   70
+164  P036  STANDARD  15:00     Point 29     6    1850   60
+165  P025  STANDARD  15:00     Point 45     1.5  900    51
+166  P236  STANDARD  15:00     Point 144    6.5  600    48
+167  P050  STANDARD  15:00     Point 148    4.5  450    46
+168  P098  STANDARD  15:15     Point 115    0.5  3800   78
+169  P059  STANDARD  15:15     Point 82     5.5  2400   64
+170  P247  STANDARD  15:15     Point 142    3.5  1050   50
+171  P022  STANDARD  15:15     Point 85     4    550    45
+172  P035  STANDARD  15:15     Point 90     6.5  500    45
+173  P178  STANDARD  15:15     Point 23     4    100    41
+174  P227  STANDARD  15:15     Point 152    6    100    41
+175  P039  STANDARD  15:30     Point 71     5    3900   78
+176  P234  STANDARD  15:30     Point 142    6    2200   61
+177  P235  STANDARD  15:30     Point 168    5.5  2200   61
+178  P099  STANDARD  15:30     Point 16     4.5  1150   50
+179  P048  STANDARD  15:30     Point 28     7.5  200    41
+180  P172  STANDARD  15:45     Point 12     5    4450   81
+181  P104  STANDARD  15:45     Point 26     4.5  1150   48
+182  P150  STANDARD  15:45     Point 75     6    1050   47
+183  P165  STANDARD  15:45     Point 192    6    800    45
+184  P061  STANDARD  15:45     Point 22     7    250    39
+185  P058  STANDARD  16:00     Point 167    6    4050   76
+186  P186  STANDARD  16:00     Point 42     6    1650   52
+187  P091  STANDARD  16:00     Point 111    7    1600   52
+188  P033  STANDARD  16:15     Point 114    6    3300   67
+189  P144  STANDARD  16:15     Point 37     3.5  2400   58
+190  P213  STANDARD  16:15     Point 1      7.5  2200   56
+191  P109  STANDARD  16:15     Point 176    4    2000   54
+192  P002  STANDARD  16:15     Point 76     7.5  500    39
+193  P218  STANDARD  16:15     Point 167    1.5  300    37
+194  P113  STANDARD  16:30     Point 86     7    4550   78
+195  P167  STANDARD  16:30     Point 114    2.5  4150   74
+196  P192  STANDARD  16:30     Point 95     1    3950   72
+197  P001  STANDARD  16:30     Point 174    2.5  3300   66
+198  P078  STANDARD  16:30     Point 157    2.5  1050   43
+199  P051  STANDARD  16:45     Point 112    1.5  4750   78
+200  P202  STANDARD  16:45     Point 100    7    4000   71
+201  P203  STANDARD  16:45     Point 5      6    3900   70
+202  P034  STANDARD  16:45     Point 106    6.5  3200   63
+203  P087  STANDARD  16:45     Point 74     2.5  3150   62
+204  P133  STANDARD  16:45     Point 185    6.5  2750   58
+205  P180  STANDARD  16:45     Point 90     0.5  2100   52
+206  P074  STANDARD  16:45     Point 176    5.5  1750   48
+207  P121  STANDARD  16:45     Point 167    2.5  600    37
+208  P030  STANDARD  16:45     Point 196    3    300    34
+209  P162  STANDARD  17:00     Point 14     8    4550   75
+210  P158  STANDARD  17:00     Point 175    5.5  3950   69
+211  P114  STANDARD  17:00     Point 129    0.5  3800   68
+212  P156  STANDARD  17:00     Point 177    2    3050   60
+213  P148  STANDARD  17:00     Point 64     5    3000   60
+214  P205  STANDARD  17:00     Point 134    6    2750   57
+215  P028  STANDARD  17:00     Point 106    5.5  1550   45
+216  P127  STANDARD  17:00     Point 51     3.5  1300   43
+217  P240  STANDARD  17:00     Point 7      4    900    39
+218  P199  STANDARD  17:15     Point 171    1.5  3950   69
+219  P103  STANDARD  17:15     Point 158    7    3100   61
+220  P175  STANDARD  17:15     Point 14     6    2350   53
+221  P197  STANDARD  17:15     Point 144    3    100    31
+222  P137  STANDARD  17:30     Point 172    3    3550   65
+223  P207  STANDARD  17:30     Point 84     5.5  3150   61
+224  P151  STANDARD  17:30     Point 182    8    2750   57
+225  P019  STANDARD  17:30     Point 64     4.5  2650   56
+226  P222  STANDARD  17:30     Point 70     5.5  850    38
+227  P054  STANDARD  17:30     Point 174    5    600    36
+228  P173  STANDARD  17:45     Point 44     5    3900   69
+229  P226  STANDARD  17:45     Point 150    6    3850   68
+230  P088  STANDARD  17:45     Point 167    5.5  3500   65
+231  P102  STANDARD  17:45     Point 93     4.5  3150   61
+232  P189  STANDARD  17:45     Point 93     3.5  2250   52
+233  P075  STANDARD  17:45     Point 169    5.5  1600   46
+234  P031  STANDARD  17:45     Point 186    7.5  850    38
+235  P008  STANDARD  18:00     Point 149    6    2450   54
+236  P027  STANDARD  18:00     Point 157    1    2200   52
+237  P122  STANDARD  18:00     Point 162    5.5  1700   47
+238  P225  STANDARD  18:15     Point 48     6    2300   53
+239  P009  STANDARD  18:15     Point 57     6    300    33
+240  P110  STANDARD  18:30     Point 140    8    4500   75
+241  P090  STANDARD  18:30     Point 192    6.5  1950   49
+242  P233  STANDARD  18:30     Point 177    2.5  1650   46
+243  P124  STANDARD  18:30     Point 24     7    700    37
+244  P072  STANDARD  18:30     Point 30     2    100    31
+245  P024  STANDARD  18:45     Point 147    4    950    39
+246  P073  STANDARD  19:00     Point 43     3    4650   76
+247  P038  STANDARD  19:00     Point 124    7.5  3950   69
+248  P246  STANDARD  19:00     Point 75     5    3650   66
+249  P010  STANDARD  19:00     Point 141    6.5  2950   59
+250  P080  STANDARD  19:00     Point 28     0.5  300    33
+
+[2] PARCEL SELECTION (0/1 knapsack)
+Capacity 100 kg | selected 62 parcels | load 100 kg | total score 7113
+ID    Node  kg   Score
+----  ----  ---  -----
+P018  N060  4    184
+P164  N076  1.5  144
+P032  N005  3.5  158
+P107  N175  2.5  163
+P111  N099  3.5  183
+P066  N099  0.5  179
+P198  N015  1.5  163
+P067  N003  3    176
+P195  N156  3.5  161
+P154  N033  1    160
+P243  N182  0.5  154
+P176  N089  2.5  159
+P183  N157  0.5  147
+P047  N013  3    146
+P193  N176  2.5  155
+P217  N110  3    132
+P056  N122  0.5  158
+P081  N148  1    130
+P064  N188  2.5  146
+P076  N183  1.5  130
+P013  N163  2.5  170
+P068  N175  3    155
+P244  N067  0.5  134
+P232  N149  1    107
+P097  N061  1.5  98
+P157  N054  3    132
+P014  N002  0.5  114
+P021  N198  2.5  113
+P120  N103  1.5  135
+P190  N155  1    99
+P177  N156  2.5  98
+P029  N071  1    120
+P231  N182  2.5  95
+P219  N070  1.5  106
+P170  N088  1    93
+P100  N019  1.5  92
+P141  N002  2.5  104
+P204  N007  0.5  118
+P023  N008  2.5  101
+P119  N040  1.5  85
+P020  N118  1    79
+P128  N142  0.5  83
+P184  N161  0.5  111
+P003  N014  1    104
+P106  N045  2.5  101
+P082  N085  2.5  100
+P092  N120  0.5  98
+P093  N179  0.5  53
+P052  N033  2    93
+P153  N104  1.5  89
+P040  N178  1.5  95
+P139  N144  1    94
+P136  N077  0.5  44
+P126  N117  1.5  70
+P098  N115  0.5  78
+P192  N095  1    72
+P051  N112  1.5  78
+P180  N090  0.5  52
+P114  N129  0.5  68
+P199  N171  1.5  69
+P027  N157  1    52
+P080  N028  0.5  33
+Greedy approximation: score 7111, load 100 kg (100.0% of the DP optimum)
+Deferred to a later trip (188): P220, P012, P208, P152, P248, P147, P237, P125, P201, P108, P096, P089, P042, P159, P171, P187, P242, P070, P169, P046, P037, P174, P016, P015, P069, P215, P065, P062, P239, P149, P084, P250, P055, P083, P041, P214, P086, P163, P160, P060, P005, P017, P006, P130, P135, P026, P145, P245, P229, P143, P057, P179, P223, P206, P112, P115, P166, P071, P191, P004, P182, P045, P118, P221, P105, P185, P200, P095, P228, P138, P085, P132, P053, P194, P116, P117, P161, P196, P212, P209, P077, P049, P140, P134, P188, P044, P210, P011, P094, P129, P155, P101, P007, P123, P181, P216, P249, P142, P079, P238, P043, P241, P146, P168, P211, P131, P063, P224, P230, P036, P025, P236, P050, P059, P247, P022, P035, P178, P227, P039, P234, P235, P099, P048, P172, P104, P150, P165, P061, P058, P186, P091, P033, P144, P213, P109, P002, P218, P113, P167, P001, P078, P202, P203, P034, P087, P133, P074, P121, P030, P162, P158, P156, P148, P205, P028, P127, P240, P103, P175, P197, P137, P207, P151, P019, P222, P054, P173, P226, P088, P102, P189, P075, P031, P008, P122, P225, P009, P110, P090, P233, P124, P072, P024, P073, P038, P246, P010
+
+DP table:
+i    item (weight,score)  0  6.5   13.5  20    26.5  33.5  40    46.5  53.5  60    66.5  73.5  80    86.5  93.5  100
+---  -------------------  -  ----  ----  ----  ----  ----  ----  ----  ----  ----  ----  ----  ----  ----  ----  ----
+0    none                 0  0     0     0     0     0     0     0     0     0     0     0     0     0     0     0
+1    P220 (6.5kg,184)     0  184   184   184   184   184   184   184   184   184   184   184   184   184   184   184
+2    P018 (4kg,184)       0  184   368   368   368   368   368   368   368   368   368   368   368   368   368   368
+3    P012 (7.5kg,161)     0  184   368   529   529   529   529   529   529   529   529   529   529   529   529   529
+4    P208 (5kg,154)       0  184   368   529   683   683   683   683   683   683   683   683   683   683   683   683
+5    P152 (4.5kg,149)     0  184   487   671   683   832   832   832   832   832   832   832   832   832   832   832
+6    P164 (1.5kg,144)     0  328   512   673   827   976   976   976   976   976   976   976   976   976   976   976
+7    P032 (3.5kg,158)     0  328   635   819   973   1134  1134  1134  1134  1134  1134  1134  1134  1134  1134  1134
+8    P107 (2.5kg,163)     0  347   649   833   994   1153  1297  1297  1297  1297  1297  1297  1297  1297  1297  1297
+9    P248 (5.5kg,142)     0  347   649   833   1094  1278  1297  1439  1439  1439  1439  1439  1439  1439  1439  1439
+10   P111 (3.5kg,183)     0  347   688   986   1170  1326  1480  1622  1622  1622  1622  1622  1622  1622  1622  1622
+11   P147 (5kg,144)       0  347   688   986   1170  1326  1480  1624  1766  1766  1766  1766  1766  1766  1766  1766
+250  P080 (0.5kg,33)      0  1534  2331  2940  3425  3886  4292  4670  5049  5369  5679  5999  6289  6566  6859  7113
+Full table: 251 rows x 201 columns, 1 column = 500 g. Excerpt shown.
+
+[3] SHORTEST PATHS FROM DEPOT D (Dijkstra) | graph: 200 nodes, 422 edges
+Stop  Name       km     Path
+----  ---------  -----  -------------------------------------------------------------------------------------
+N002  Point 2    12.26  D > N003 > N008 > N039 > N150 > N059 > N030 > N021 > N002
+N003  Point 3    2.23   D > N003
+N005  Point 5    6.47   D > N005
+N007  Point 7    15.38  D > N005 > N007
+N008  Point 8    4.43   D > N003 > N008
+N013  Point 13   9.73   D > N003 > N008 > N013
+N014  Point 14   5.84   D > N003 > N008 > N014
+N015  Point 15   3.88   D > N185 > N171 > N015
+N019  Point 19   7.27   D > N003 > N106 > N077 > N053 > N019
+N028  Point 28   12.85  D > N003 > N106 > N161 > N042 > N126 > N192 > N138 > N028
+N033  Point 33   15.45  D > N009 > N017 > N096 > N065 > N049 > N033
+N040  Point 40   10.07  D > N003 > N008 > N013 > N040
+N045  Point 45   8.02   D > N003 > N106 > N161 > N146 > N045
+N054  Point 54   8.59   D > N005 > N047 > N054
+N060  Point 60   13.46  D > N003 > N008 > N039 > N150 > N059 > N030 > N021 > N002 > N060
+N061  Point 61   1.62   D > N061
+N067  Point 67   12.77  D > N005 > N068 > N191 > N197 > N143 > N067
+N070  Point 70   5.19   D > N061 > N110 > N071 > N070
+N071  Point 71   4.05   D > N061 > N110 > N071
+N076  Point 76   8.52   D > N061 > N110 > N071 > N178 > N137 > N076
+N077  Point 77   4.80   D > N003 > N106 > N077
+N085  Point 85   13.47  D > N009 > N017 > N096 > N065 > N049 > N114 > N085
+N088  Point 88   2.95   D > N003 > N088
+N089  Point 89   8.87   D > N003 > N008 > N039 > N150 > N059 > N089
+N090  Point 90   8.70   D > N003 > N008 > N039 > N150 > N059 > N090
+N095  Point 95   14.09  D > N005 > N068 > N191 > N197 > N143 > N102 > N095
+N099  Point 99   15.55  D > N009 > N017 > N096 > N065 > N049 > N033 > N099
+N103  Point 103  5.91   D > N009 > N017 > N103
+N104  Point 104  6.47   D > N009 > N104
+N110  Point 110  2.74   D > N061 > N110
+N112  Point 112  8.34   D > N009 > N017 > N096 > N112
+N115  Point 115  14.69  D > N001 > N043 > N115
+N117  Point 117  11.19  D > N009 > N024 > N052 > N117
+N118  Point 118  9.67   D > N005 > N034 > N118
+N120  Point 120  7.20   D > N003 > N106 > N161 > N120
+N122  Point 122  9.12   D > N005 > N047 > N054 > N122
+N129  Point 129  2.88   D > N003 > N183 > N129
+N142  Point 142  9.52   D > N005 > N068 > N191 > N142
+N144  Point 144  9.47   D > N009 > N017 > N096 > N112 > N144
+N148  Point 148  10.60  D > N005 > N020 > N083 > N148
+N149  Point 149  1.05   D > N149
+N155  Point 155  8.70   D > N003 > N106 > N077 > N053 > N019 > N155
+N156  Point 156  13.88  D > N001 > N156
+N157  Point 157  15.45  D > N005 > N068 > N191 > N197 > N143 > N102 > N173 > N157
+N161  Point 161  5.70   D > N003 > N106 > N161
+N163  Point 163  11.15  D > N009 > N024 > N052 > N163
+N171  Point 171  1.98   D > N185 > N171
+N175  Point 175  9.90   D > N009 > N024 > N031 > N175
+N176  Point 176  10.84  D > N009 > N104 > N046 > N184 > N081 > N176
+N178  Point 178  5.53   D > N061 > N110 > N071 > N178
+N179  Point 179  9.29   D > N003 > N008 > N039 > N150 > N059 > N030 > N179
+N182  Point 182  10.97  D > N009 > N024 > N031 > N032 > N182
+N183  Point 183  2.71   D > N003 > N183
+N188  Point 188  10.49  D > N009 > N017 > N096 > N112 > N144 > N188
+N198  Point 198  14.43  D > N003 > N106 > N161 > N042 > N126 > N087 > N069 > N134 > N010 > N016 > N097 > N198
+
+[4] DELIVERY ROUTE
+  Method             km      Late  Weighted late min
+-------------------  ------  ----  -----------------
+  nearest_neighbour  192.39  32    20974
+  two_opt            171.13  35    20498
+* deadline_aware     229.97  27    21901
+
+Final route (deadline_aware): D -> N149 -> N061 -> N110 -> N171 -> N015 -> N103 -> N104 -> N175 -> N182 -> N163 -> N156 -> N115 -> N117 -> N076 -> N071 -> N070 -> N013 -> N040 -> N089 -> N090 -> N002 -> N060 -> N179 -> N014 -> N008 -> N178 -> N112 -> N144 -> N188 -> N142 -> N118 -> N005 -> N054 -> N122 -> N148 -> N161 -> N003 -> N183 -> N129 -> N088 -> N067 -> N095 -> N157 -> N099 -> N033 -> N176 -> N019 -> N155 -> N198 -> N007 -> N028 -> N045 -> N120 -> N077 -> N085 -> D
+Route length: 229.97 km | MST lower bound 122.97 km (route is at most 1.87x the optimum)
+Leg  Road path                                                                       km     Total   Arrive  Deliver
+---  ------------------------------------------------------------------------------  -----  ------  ------  --------------------
+1    D > N149                                                                        1.05   1.05    09:03   P232
+2    N149 > N185 > N061                                                              1.54   2.59    09:10   P097
+3    N061 > N110                                                                     1.12   3.71    09:15   P217
+4    N110 > N171                                                                     1.26   4.97    09:21   P199
+5    N171 > N015                                                                     1.90   6.87    09:29   P198
+6    N015 > N009 > N017 > N103                                                       2.80   9.67    09:39   P120
+7    N103 > N017 > N009 > N104                                                       2.50   12.17   09:48   P153
+8    N104 > N024 > N031 > N175                                                       3.90   16.07   10:00   P107, P068
+9    N175 > N031 > N032 > N182                                                       2.45   18.52   10:09   P243, P231
+10   N182 > N186 > N163                                                              2.34   20.86   10:18   P013
+11   N163 > N154 > N113 > N037 > N001 > N156                                         6.98   27.84   10:37   P195, P177
+12   N156 > N115                                                                     1.18   29.02   10:43   P098
+13   N115 > N043 > N001 > N037 > N050 > N117                                         6.60   35.62   11:02   P126
+14   N117 > N180 > N170 > N159 > N076                                                3.64   39.26   11:14   P164 LATE
+15   N076 > N137 > N178 > N071                                                       4.47   43.73   11:27   P029
+16   N071 > N070                                                                     1.14   44.87   11:33   P219
+17   N070 > N008 > N013                                                              6.47   51.34   11:52   P047
+18   N013 > N040                                                                     0.34   51.68   11:56   P119
+19   N040 > N013 > N008 > N039 > N150 > N059 > N089                                  10.08  61.76   12:23   P176 LATE
+20   N089 > N090                                                                     0.28   62.04   12:26   P180
+21   N090 > N100 > N153 > N002                                                       3.81   65.85   12:39   P014 LATE, P141
+22   N002 > N060                                                                     1.20   67.05   12:44   P018 LATE
+23   N060 > N002 > N021 > N179                                                       4.28   71.33   12:58   P093
+24   N179 > N030 > N059 > N150 > N014                                                3.59   74.92   13:09   P003
+25   N014 > N008                                                                     1.41   76.33   13:16   P023
+26   N008 > N070 > N071 > N178                                                       3.79   80.12   13:28   P040
+27   N178 > N012 > N015 > N009 > N017 > N096 > N112                                  7.56   87.68   13:49   P051
+28   N112 > N144                                                                     1.13   88.81   13:55   P139
+29   N144 > N188                                                                     1.02   89.83   14:00   P064 LATE
+30   N188 > N062 > N197 > N191 > N142                                                4.92   94.75   14:15   P128
+31   N142 > N118                                                                     1.49   96.24   14:21   P020
+32   N118 > N034 > N005                                                              3.20   99.44   14:32   P032 LATE
+33   N005 > N047 > N054                                                              2.12   101.56  14:40   P157 LATE
+34   N054 > N122                                                                     0.53   102.09  14:45   P056 LATE
+35   N122 > N054 > N093 > N148                                                       3.12   105.21  14:55   P081 LATE
+36   N148 > N026 > N025 > N109 > N161                                                6.61   111.82  15:14   P184
+37   N161 > N106 > N003                                                              3.47   115.29  15:25   P067 LATE
+38   N003 > N183                                                                     0.48   115.77  15:29   P076 LATE
+39   N183 > N129                                                                     0.17   115.94  15:33   P114
+40   N129 > N183 > N088                                                              1.19   117.13  15:39   P170 LATE
+41   N088 > N003 > D > N005 > N068 > N191 > N197 > N143 > N067                       15.72  132.85  16:19   P244 LATE
+42   N067 > N102 > N095                                                              2.77   135.62  16:29   P192
+43   N095 > N173 > N157                                                              2.54   138.16  16:38   P183 LATE, P027
+44   N157 > N066 > N099                                                              3.23   141.39  16:49   P111 LATE, P066 LATE
+45   N099 > N033                                                                     0.10   141.49  16:52   P154 LATE, P052 LATE
+46   N033 > N049 > N176                                                              5.58   147.07  17:08   P193 LATE
+47   N176 > N081 > N184 > N046 > N104 > N009 > D > N003 > N106 > N077 > N053 > N019  18.11  165.18  17:55   P100 LATE
+48   N019 > N155                                                                     1.43   166.61  18:01   P190 LATE
+49   N155 > N139 > N141 > N086 > N087 > N069 > N134 > N010 > N016 > N097 > N198      10.46  177.07  18:29   P021 LATE
+50   N198 > N167 > N041 > N107 > N007                                                4.74   181.81  18:44   P204 LATE
+51   N007 > N107 > N041 > N028                                                       5.10   186.91  18:59   P080
+52   N028 > N138 > N192 > N126 > N042 > N045                                         6.81   193.72  19:18   P106 LATE
+53   N045 > N120                                                                     0.84   194.56  19:23   P092 LATE
+54   N120 > N161 > N077                                                              3.67   198.23  19:35   P136 LATE
+55   N077 > N106 > N003 > D > N009 > N017 > N096 > N065 > N049 > N114 > N085         18.27  216.50  20:22   P082 LATE
+56   N085 > N114 > N049 > N065 > N096 > N017 > N009 > D                              13.47  229.97  20:57   return to depot
+
+[5] PACKING PLAN (load in this order; last delivery goes in first)
+Load #  ID    Node  kg   Position
+------  ----  ----  ---  -----------------
+1       P082  N085  2.5  bottom / deepest
+2       P136  N077  0.5
+3       P092  N120  0.5
+4       P106  N045  2.5
+5       P080  N028  0.5
+6       P204  N007  0.5
+7       P021  N198  2.5
+8       P190  N155  1
+9       P100  N019  1.5
+10      P193  N176  2.5
+11      P052  N033  2
+12      P154  N033  1
+13      P111  N099  3.5
+14      P066  N099  0.5
+15      P027  N157  1
+16      P183  N157  0.5
+17      P192  N095  1
+18      P244  N067  0.5
+19      P170  N088  1
+20      P114  N129  0.5
+21      P076  N183  1.5
+22      P067  N003  3
+23      P184  N161  0.5
+24      P081  N148  1
+25      P056  N122  0.5
+26      P157  N054  3
+27      P032  N005  3.5
+28      P020  N118  1
+29      P128  N142  0.5
+30      P064  N188  2.5
+31      P139  N144  1
+32      P051  N112  1.5
+33      P040  N178  1.5
+34      P023  N008  2.5
+35      P003  N014  1
+36      P093  N179  0.5
+37      P018  N060  4
+38      P141  N002  2.5
+39      P014  N002  0.5
+40      P180  N090  0.5
+41      P176  N089  2.5
+42      P119  N040  1.5
+43      P047  N013  3
+44      P219  N070  1.5
+45      P029  N071  1
+46      P164  N076  1.5
+47      P126  N117  1.5
+48      P098  N115  0.5
+49      P195  N156  3.5
+50      P177  N156  2.5
+51      P013  N163  2.5
+52      P231  N182  2.5
+53      P243  N182  0.5
+54      P068  N175  3
+55      P107  N175  2.5
+56      P153  N104  1.5
+57      P120  N103  1.5
+58      P198  N015  1.5
+59      P199  N171  1.5
+60      P217  N110  3
+61      P097  N061  1.5
+62      P232  N149  1    top / by the door
+
+[6] STAGE RUNTIMES (single run)
+Stage                     ms
+------------------------  -------
+1. sorting                0.435
+2. feasibility check      0.477
+3. knapsack DP            3.395
+3b. knapsack greedy       0.285
+4. Dijkstra (all stops)   14.625
+5. nearest neighbour      0.429
+6. 2-opt                  2.141
+8. deadline-aware search  890.765

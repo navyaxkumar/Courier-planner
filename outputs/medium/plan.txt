@@ -1,0 +1,177 @@
+[1] PARCEL PRIORITY ORDER (merge sort: priority, deadline, value)
+#   ID    Class     Deadline  Destination  kg   Value  Score
+--  ----  --------  --------  -----------  ---  -----  -----
+1   P005  URGENT    10:15     Point 6      1.5  4150   181
+2   P006  URGENT    11:00     Point 27     5.5  2550   161
+3   P026  URGENT    11:45     Point 17     3    4650   177
+4   P017  URGENT    11:45     Point 18     3.5  2700   158
+5   P027  URGENT    11:45     Point 35     1    1200   143
+6   P001  URGENT    12:00     Point 24     1    4800   178
+7   P023  URGENT    13:00     Point 18     4    1000   134
+8   P010  URGENT    13:00     Point 32     4.5  150    125
+9   P016  EXPRESS   11:15     Point 5      4.5  1150   105
+10  P046  EXPRESS   11:45     Point 33     0.5  3950   130
+11  P011  EXPRESS   12:00     Point 13     3    4900   139
+12  P013  EXPRESS   13:00     Point 13     7    4900   133
+13  P037  EXPRESS   13:00     Point 32     0.5  1450   98
+14  P028  EXPRESS   13:45     Point 35     3    2600   105
+15  P034  EXPRESS   14:00     Point 6      5    3500   113
+16  P018  EXPRESS   15:00     Point 32     5.5  4650   118
+17  P047  EXPRESS   15:15     Point 3      6.5  3550   105
+18  P008  EXPRESS   15:15     Point 6      0.5  2050   90
+19  P044  EXPRESS   15:45     Point 14     5    1000   77
+20  P031  EXPRESS   16:00     Point 1      6.5  3600   102
+21  P022  STANDARD  13:00     Point 9      6.5  3000   84
+22  P036  STANDARD  13:15     Point 29     5.5  3600   88
+23  P003  STANDARD  13:30     Point 27     0.5  3250   83
+24  P049  STANDARD  13:30     Point 35     7.5  2700   78
+25  P038  STANDARD  13:30     Point 28     1    1200   63
+26  P002  STANDARD  14:00     Point 22     6    600    54
+27  P014  STANDARD  14:30     Point 25     4    3800   83
+28  P015  STANDARD  14:30     Point 9      2.5  3250   77
+29  P033  STANDARD  14:30     Point 7      2    1450   59
+30  P020  STANDARD  15:00     Point 39     1    4400   86
+31  P042  STANDARD  15:15     Point 36     3    3400   74
+32  P035  STANDARD  15:30     Point 17     0.5  2300   62
+33  P050  STANDARD  16:00     Point 18     4    3100   67
+34  P009  STANDARD  16:45     Point 2      4    4550   76
+35  P032  STANDARD  17:00     Point 22     7.5  2150   51
+36  P045  STANDARD  17:00     Point 18     8    1350   43
+37  P043  STANDARD  17:15     Point 17     5    4350   73
+38  P021  STANDARD  17:30     Point 23     5    4250   72
+39  P048  STANDARD  17:30     Point 8      8    650    36
+40  P004  STANDARD  17:45     Point 25     6.5  3800   68
+41  P019  STANDARD  17:45     Point 29     5.5  550    35
+42  P025  STANDARD  18:00     Point 24     1.5  4450   74
+43  P024  STANDARD  18:00     Point 8      7.5  750    37
+44  P012  STANDARD  18:15     Point 29     8    1600   46
+45  P039  STANDARD  18:15     Point 9      8    1050   40
+46  P007  STANDARD  18:30     Point 38     7.5  2900   59
+47  P041  STANDARD  18:30     Point 6      4    2900   59
+48  P029  STANDARD  18:30     Point 15     1.5  2700   57
+49  P040  STANDARD  18:45     Point 34     7.5  3250   62
+50  P030  STANDARD  18:45     Point 25     2.5  2950   59
+
+[2] PARCEL SELECTION (0/1 knapsack)
+Capacity 40 kg | selected 20 parcels | load 40 kg | total score 2321
+ID    Node  kg   Score
+----  ----  ---  -----
+P005  N006  1.5  181
+P006  N027  5.5  161
+P026  N017  3    177
+P017  N018  3.5  158
+P027  N035  1    143
+P001  N024  1    178
+P023  N018  4    134
+P010  N032  4.5  125
+P046  N033  0.5  130
+P011  N013  3    139
+P037  N032  0.5  98
+P028  N035  3    105
+P008  N006  0.5  90
+P003  N027  0.5  83
+P038  N028  1    63
+P015  N009  2.5  77
+P020  N039  1    86
+P035  N017  0.5  62
+P025  N024  1.5  74
+P029  N015  1.5  57
+Greedy approximation: score 2314, load 40 kg (99.7% of the DP optimum)
+Deferred to a later trip (30): P016, P013, P034, P018, P047, P044, P031, P022, P036, P049, P002, P014, P033, P042, P050, P009, P032, P045, P043, P021, P048, P004, P019, P024, P012, P039, P007, P041, P040, P030
+
+DP table:
+i   item (weight,score)  0  2.5  5.5  8     10.5  13.5  16    18.5  21.5  24    26.5  29.5  32    34.5  37.5  40
+--  -------------------  -  ---  ---  ----  ----  ----  ----  ----  ----  ----  ----  ----  ----  ----  ----  ----
+0   none                 0  0    0    0     0     0     0     0     0     0     0     0     0     0     0     0
+1   P005 (1.5kg,181)     0  181  181  181   181   181   181   181   181   181   181   181   181   181   181   181
+2   P006 (5.5kg,161)     0  181  181  342   342   342   342   342   342   342   342   342   342   342   342   342
+3   P026 (3kg,177)       0  181  358  358   519   519   519   519   519   519   519   519   519   519   519   519
+4   P017 (3.5kg,158)     0  181  358  516   519   677   677   677   677   677   677   677   677   677   677   677
+5   P027 (1kg,143)       0  324  501  516   659   677   820   820   820   820   820   820   820   820   820   820
+6   P001 (1kg,178)       0  359  536  679   837   840   998   998   998   998   998   998   998   998   998   998
+7   P023 (4kg,134)       0  359  536  679   837   840   998   998   1132  1132  1132  1132  1132  1132  1132  1132
+8   P010 (4.5kg,125)     0  359  536  679   837   840   998   1096  1132  1257  1257  1257  1257  1257  1257  1257
+9   P016 (4.5kg,105)     0  359  536  679   837   840   998   1096  1132  1257  1257  1362  1362  1362  1362  1362
+10  P046 (0.5kg,130)     0  451  632  809   967   970   1128  1128  1262  1331  1387  1492  1492  1492  1492  1492
+11  P011 (3kg,139)       0  451  632  809   967   1106  1128  1240  1267  1401  1470  1526  1631  1631  1631  1631
+50  P030 (2.5kg,59)      0  496  903  1114  1229  1386  1523  1609  1739  1826  1912  2017  2094  2160  2255  2321
+Full table: 51 rows x 81 columns, 1 column = 500 g. Excerpt shown.
+
+[3] SHORTEST PATHS FROM DEPOT D (Dijkstra) | graph: 40 nodes, 86 edges
+Stop  Name      km    Path
+----  --------  ----  -----------------------------
+N006  Point 6   4.90  D > N001 > N004 > N006
+N009  Point 9   6.54  D > N003 > N016 > N005 > N009
+N013  Point 13  4.49  D > N018 > N021 > N013
+N015  Point 15  3.20  D > N003 > N016 > N015
+N017  Point 17  1.52  D > N003 > N017
+N018  Point 18  2.22  D > N018
+N024  Point 24  4.58  D > N002 > N024
+N027  Point 27  3.77  D > N002 > N027
+N028  Point 28  4.51  D > N002 > N028
+N032  Point 32  5.42  D > N003 > N010 > N020 > N032
+N033  Point 33  5.15  D > N018 > N021 > N013 > N033
+N035  Point 35  6.35  D > N002 > N024 > N035
+N039  Point 39  3.99  D > N001 > N004 > N039
+
+[4] DELIVERY ROUTE
+  Method             km     Late  Weighted late min
+-------------------  -----  ----  -----------------
+  nearest_neighbour  40.85  0     0
+  two_opt            36.43  0     0
+* deadline_aware     36.43  0     0
+
+Final route (deadline_aware): D -> N032 -> N009 -> N015 -> N017 -> N039 -> N006 -> N033 -> N013 -> N018 -> N035 -> N024 -> N028 -> N027 -> D
+Route length: 36.43 km | MST lower bound 24.20 km (route is at most 1.51x the optimum)
+Leg  Road path                      km    Total  Arrive  Deliver
+---  -----------------------------  ----  -----  ------  ---------------
+1    D > N003 > N010 > N020 > N032  5.42  5.42   09:14   P010, P037
+2    N032 > N009                    1.77  7.19   09:21   P015
+3    N009 > N005 > N015             5.27  12.46  09:36   P029
+4    N015 > N017                    1.90  14.36  09:44   P026, P035
+5    N017 > N001 > N004 > N039      4.46  18.82  09:58   P020
+6    N039 > N031 > N006             1.10  19.92  10:03   P005, P008
+7    N006 > N033                    0.63  20.55  10:08   P046
+8    N033 > N013                    0.66  21.21  10:12   P011
+9    N013 > N021 > N018             2.27  23.48  10:21   P017, P023
+10   N018 > N012 > N008 > N035      5.16  28.64  10:36   P027, P028
+11   N035 > N024                    1.77  30.41  10:43   P001, P025
+12   N024 > N028                    1.27  31.68  10:50   P038
+13   N028 > N002 > N027             0.98  32.66  10:55   P006, P003
+14   N027 > N002 > D                3.77  36.43  11:07   return to depot
+
+[5] PACKING PLAN (load in this order; last delivery goes in first)
+Load #  ID    Node  kg   Position
+------  ----  ----  ---  -----------------
+1       P006  N027  5.5  bottom / deepest
+2       P003  N027  0.5
+3       P038  N028  1
+4       P025  N024  1.5
+5       P001  N024  1
+6       P028  N035  3
+7       P027  N035  1
+8       P023  N018  4
+9       P017  N018  3.5
+10      P011  N013  3
+11      P046  N033  0.5
+12      P005  N006  1.5
+13      P008  N006  0.5
+14      P020  N039  1
+15      P026  N017  3
+16      P035  N017  0.5
+17      P029  N015  1.5
+18      P015  N009  2.5
+19      P010  N032  4.5
+20      P037  N032  0.5  top / by the door
+
+[6] STAGE RUNTIMES (single run)
+Stage                     ms
+------------------------  -----
+1. sorting                0.086
+2. feasibility check      0.076
+3. knapsack DP            0.401
+3b. knapsack greedy       0.083
+4. Dijkstra (all stops)   0.645
+5. nearest neighbour      0.039
+6. 2-opt                  0.154
+8. deadline-aware search  2.541

@@ -1,0 +1,85 @@
+{
+  "capacity_kg": 15.0,
+  "selected": [
+    "P01",
+    "P07",
+    "P10",
+    "P12",
+    "P04",
+    "P02",
+    "P05"
+  ],
+  "load_kg": 15.0,
+  "score": 864,
+  "greedy_score": 847,
+  "deferred": [
+    "P08",
+    "P11",
+    "P09",
+    "P03",
+    "P06"
+  ],
+  "rejected": [],
+  "route_method": "deadline_aware",
+  "route": [
+    "D",
+    "A",
+    "C",
+    "J",
+    "H",
+    "E",
+    "D"
+  ],
+  "road_path": [
+    "D",
+    "A",
+    "B",
+    "C",
+    "G",
+    "J",
+    "I",
+    "H",
+    "E",
+    "D"
+  ],
+  "distance_km": 22.2,
+  "late_parcels": 0,
+  "load_order": [
+    "P07",
+    "P02",
+    "P04",
+    "P01",
+    "P10",
+    "P12",
+    "P05"
+  ],
+  "comparison": {
+    "nearest_neighbour": {
+      "km": 22.7,
+      "late": 1
+    },
+    "two_opt": {
+      "km": 22.2,
+      "late": 0
+    },
+    "exact_shortest": {
+      "km": 22.2,
+      "late": 1
+    },
+    "deadline_aware": {
+      "km": 22.2,
+      "late": 0
+    }
+  },
+  "timings_ms": {
+    "1. sorting": 0.0802,
+    "2. feasibility check": 0.0518,
+    "3. knapsack DP": 0.0889,
+    "3b. knapsack greedy": 0.0797,
+    "4. Dijkstra (all stops)": 0.1689,
+    "5. nearest neighbour": 0.0267,
+    "6. 2-opt": 0.0309,
+    "7. Held-Karp (exact)": 0.2773,
+    "8. deadline-aware search": 0.6507
+  }
+}
