@@ -83,13 +83,3 @@ All data is synthetic. `python scripts/generate_data.py` recreates it.
 - Constant travel speed, no traffic.
 - Routes for more than 12 stops are heuristic.
 
-## Uploading to GitHub
-Create an empty repository on GitHub, then:
-```bash
-git init
-git add .
-git commit -m "Intelligent courier planning system"
-git branch -M main
-git remote add origin https://github.com/<username>/<repository>.git
-git push -u origin main
-```
